@@ -6,3 +6,5 @@ Pair with a cronjob
 `@daily /path/to/delete-old-screenshots.sh`
 
 And all of your 1 month+ old screenshots will be moved to your Trash.
+
+You will need to download https://github.com/tonywalker1/notify-send-all and plate it to your `/bin` or `/usr/bin` directory and make it executable.
